@@ -63,8 +63,8 @@ Using Regen GUI
 + ``/regen wand`` -> Gives Regen Wand
 + ``/regen reload`` -> Reloads The Plugin
 + ``/regen regions reload`` -> Reloads Region.yml
-+ ``/regen help -> Shows Available Commands
-+ ``/regen version -> Shows Plugin Version
++ ``/regen help`` -> Shows Available Commands
++ ``/regen version`` -> Shows Plugin Version
 
 ## Permission Nodes
 + ``regen.reload``    -> Allow To Reload The Plugins
