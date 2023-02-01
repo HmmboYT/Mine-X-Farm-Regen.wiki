@@ -7,7 +7,7 @@ You Have Complete Control Over What Blocks To Regen And Their Delays.
 This Plugin Needs No Dependencies And Is Verified To Work On 1.12-1.19. 
   
 ## **Download**
-Current Version ➡️ ``Mine Farm Regen 3.0``   
+Current Version ➡️ ``Mine Farm Regen 3.2``   
 Spigot ➡️ [Download](https://www.spigotmc.org/resources/mine-x-farm-regen%E2%9B%8F%EF%B8%8F-1-12-1-19.107060/)
   
 
