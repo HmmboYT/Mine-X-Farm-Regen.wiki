@@ -57,7 +57,15 @@ Using Regen GUI
 + Blocks
  Coal Block, Iron Block, Gold Block, Diamond Block, Redstone Block, Lapis Block, Emerald Block, Netherite Block , Stone, Deepslate.
 + Woods
- Oak, Spruce, Birch, Jungle, Acacia, DarkOoak.  
+ Oak, Spruce, Birch, Jungle, Acacia, Dark Oak.
++ Exposed Copper, Weathered Copper, Oxidized Copper, Waxed Exposed Copper, Waxed Weathered Copper, Waxed Oxidized Copper.  
+
+### **Particles / Region Visualizer**
++ Particle Is Decorative And Has Nothing To Do With Plugin Working
++ Particles Don't Work If Regen Is In A Straight Line
++ Particles Are Generated Until Its Volume Reaches 1.5k
++ Particles May Cause Lag To The Player
++ Particles Is Visible Only To Player Who Made Selection
 
 ## Other Commands
 + ``/regen wand`` -> Gives Regen Wand
@@ -65,6 +73,7 @@ Using Regen GUI
 + ``/regen regions reload`` -> Reloads Region.yml
 + ``/regen help`` -> Shows Available Commands
 + ``/regen version`` -> Shows Plugin Version
++ ``/regen particle [on/off]`` -> Turns On/Off Particles
 
 ## Permission Nodes
 + ``regen.reload``    -> Allow To Reload The Plugins
@@ -75,11 +84,13 @@ Using Regen GUI
 + ``regen.regions``   -> Allow To Reload Regions
 + ``regen.gui``       -> Allow To Open Regen GUI
 + ``regen.wand``      -> Allows To Get Wand
++ ``regen.particle``      -> Allows To Access All Features Of Regen Visualizer
 
 
 ## Editing The Config File
 ``Block_Regen: true`` Regeneration On / OFF  
-``Farm_Protect: true`` Protection Of Crop Damage By Player Or Entity By Jumping On / OFF  
+``Farm_Protect: true`` Protection Of Crop Damage By Player Or Entity By Jumping On / OFF 
+``Particle: true`` Region Visualizer On / Off 
   
 ``World: world`` Name Of Your World You Want Blocks To Regenerate  
 ``prefix: §f[§eRegen§f]`` The Prefix In Chat Messages. Use ``§`` For Colour Coding  
