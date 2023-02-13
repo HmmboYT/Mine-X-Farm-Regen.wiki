@@ -51,16 +51,16 @@ Using Regen GUI
 + Click On ``Delete Regen`` To Open Regen Delete GUI
 + Click On The Region Number You Want Your Region Deleted
 
-### **Supported Blocks**
+## **Supported Blocks**
 + Ores
  Coal Ore, Iron Ore, Gold Ore, Diamond Ore, Redstone Ore, Lapis Lazuli Ore, Emerald Ore, Deepslate Coal Ore, Deepslate Iron Ore, Deepslate Gold Ore, Deepslate Diamond Ore, Deepslate Redstone Ore, Deepslate Lapis Lazuli Ore, Deepslate Emerald Ore , Ancient Debris and Nether Quartz Ore.
 + Blocks
  Coal Block, Iron Block, Gold Block, Diamond Block, Redstone Block, Lapis Block, Emerald Block, Netherite Block , Stone, Deepslate.
 + Woods
- Oak, Spruce, Birch, Jungle, Acacia, Dark Oak.
-+ Exposed Copper, Weathered Copper, Oxidized Copper, Waxed Exposed Copper, Waxed Weathered Copper, Waxed Oxidized Copper.  
+ Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Crimson Stem , Warped Stem.
++ Exposed Copper, Weathered Copper, Oxidized Copper, Waxed Exposed Copper, Waxed Weathered Copper, Waxed Oxidized Copper , Stone , DeepSlate 
 
-### **Particles / Region Visualizer**
+## **Particles / Region Visualizer**
 + Particle Is Decorative And Has Nothing To Do With Plugin Working
 + Particles Don't Work If Regen Is In A Straight Line
 + Particles Are Generated Until Its Volume Reaches 1.5k
