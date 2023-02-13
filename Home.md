@@ -7,7 +7,7 @@ You Have Complete Control Over What Blocks To Regen And Their Delays.
 This Plugin Needs No Dependencies And Is Verified To Work On 1.12-1.19. 
   
 ## **Download**
-Current Version ➡️ ``Mine Farm Regen 3.2``   
+Current Version ➡️ ``Mine Farm Regen 4.1.2``   
 Spigot ➡️ [Download](https://www.spigotmc.org/resources/mine-x-farm-regen%E2%9B%8F%EF%B8%8F-1-12-1-19.107060/)
   
 
@@ -91,6 +91,8 @@ Using Regen GUI
 ``Block_Regen: true`` Regeneration On / OFF  
 ``Farm_Protect: true`` Protection Of Crop Damage By Player Or Entity By Jumping On / OFF 
 ``Particle: true`` Region Visualizer On / Off 
+``Regen_As_Seed: true`` Regenerates Crop As Seed
+``Crop_Drop_XP: true`` Crops Will Drop Xp
   
 ``World: world`` Name Of Your World You Want Blocks To Regenerate  
 ``prefix: §f[§eRegen§f]`` The Prefix In Chat Messages. Use ``§`` For Colour Coding  
@@ -98,6 +100,8 @@ Using Regen GUI
 ``Block_Name:`` Name Of The Supported Blocks To Regenerate  
     ``Amount: 1`` Number of Drops  
     ``Delay: 20`` Delay Of Regeneration In Seconds
+    ``XP: 10`` Experience Drops As Points Not Level
+    ``Drop:`` Custom Drop Refer Drop Edit Section 
 
 
 
