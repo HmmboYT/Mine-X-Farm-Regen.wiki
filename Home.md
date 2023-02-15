@@ -125,7 +125,7 @@ Using Regen GUI
 ``World: world`` Name Of Your World You Want Blocks To Regenerate  
 ``prefix: §f[§eRegen§f]`` The Prefix In Chat Messages. Use ``§`` For Colour Coding  
 
-``Block_Name:`` Name Of The Supported Blocks To Regenerate 
+``Block_Name:`` Name Of The Supported Blocks To Regenerate   
     ``Enabled: true`` Enable Per Block Regen    
     ``Amount: 1`` Number of Drops  
     ``Delay: 20`` Delay Of Regeneration In Seconds   
